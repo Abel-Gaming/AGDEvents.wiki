@@ -32,3 +32,12 @@
 
 ### Server
 `TriggerEvent("AGDEvents:SpawnVehicle", targetPlayerID, vehicleModel, WarpIntoCar)`
+
+***
+
+# 3D Text
+### Client
+`TriggerEvent("AGDEvents:3DText", x, y, z, scale, text)`
+
+### Server
+`TriggerEvent("AGDEvents:3DText", targetPlayerID, x, y, z, scale, text)`
