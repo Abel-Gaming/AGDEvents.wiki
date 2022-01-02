@@ -28,16 +28,16 @@
 
 # Spawn Vehicle
 ### Client
-`TriggerEvent("AGDEvents:SpawnVehicle", vehicleModel, WarpIntoCar)`
+`TriggerEvent("AGDEvents:SpawnVehicle", vehicleModel --[[ STRING ]], WarpIntoCar --[[ BOOL ]])`
 
 ### Server
-`TriggerEvent("AGDEvents:SpawnVehicle", targetPlayerID, vehicleModel, WarpIntoCar)`
+`TriggerEvent("AGDEvents:SpawnVehicle", targetPlayerID, vehicleModel --[[ STRING ]], WarpIntoCar --[[ BOOL ]])`
 
 ***
 
 # 3D Text
 ### Client
-`TriggerEvent("AGDEvents:3DText", x, y, z, scale, text)`
+`TriggerEvent("AGDEvents:3DText", x, y, z, scale --[[ INT ]], text --[[ STRING]])`
 
 ### Server
-`TriggerEvent("AGDEvents:3DText", targetPlayerID, x, y, z, scale, text)`
+`TriggerEvent("AGDEvents:3DText", targetPlayerID, x, y, z, scale --[[ INT ]], text --[[ STRING ]])`
