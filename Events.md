@@ -23,3 +23,12 @@
 
 ### Server
 `TriggerEvent("AGDEvents:SuccessMessage", targetPlayerID, "ENTER MESSAGE")`
+
+***
+
+# Spawn Vehicle
+### Client
+`TriggerEvent("AGDEvents:SpawnVehicle", vehicleModel, WarpIntoCar)`
+
+### Server
+`TriggerEvent("AGDEvents:SpawnVehicle", targetPlayerID, vehicleModel, WarpIntoCar)`
