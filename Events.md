@@ -1,10 +1,10 @@
 # Error Message
-### Client
+### Client (LUA)
 ```lua
 TriggerEvent("AGDEvents:ErrorMessage", "ENTER MESSAGE")
 ```
 
-### Server
+### Server (LUA)
 ```lua
 TriggerEvent("AGDEvents:ErrorMessage", targetPlayerID, "ENTER MESSAGE")
 ```
@@ -13,12 +13,12 @@ TriggerEvent("AGDEvents:ErrorMessage", targetPlayerID, "ENTER MESSAGE")
 ***
 
 # Info Message
-### Client
+### Client (LUA)
 ```lua
 TriggerEvent("AGDEvents:InfoMessage", "ENTER MESSAGE")
 ```
 
-### Server
+### Server (LUA)
 ```lua
 TriggerEvent("AGDEvents:InfoMessage", targetPlayerID, "ENTER MESSAGE")
 ```
@@ -26,12 +26,12 @@ TriggerEvent("AGDEvents:InfoMessage", targetPlayerID, "ENTER MESSAGE")
 ***
 
 # Success Message
-### Client
+### Client (LUA)
 ```lua
 TriggerEvent("AGDEvents:SuccessMessage", "ENTER MESSAGE")
 ```
 
-### Server
+### Server (LUA)
 ```lua
 TriggerEvent("AGDEvents:SuccessMessage", targetPlayerID, "ENTER MESSAGE")
 ```
@@ -39,12 +39,12 @@ TriggerEvent("AGDEvents:SuccessMessage", targetPlayerID, "ENTER MESSAGE")
 ***
 
 # Spawn Vehicle
-### Client
+### Client (LUA)
 ```lua
 TriggerEvent("AGDEvents:SpawnVehicle", vehicleModel --[[ STRING ]], WarpIntoCar --[[ BOOL ]])
 ```
 
-### Server
+### Server (LUA)
 ```lua
 TriggerEvent("AGDEvents:SpawnVehicle", targetPlayerID, vehicleModel --[[ STRING ]], WarpIntoCar --[[ BOOL ]])
 ```
@@ -52,12 +52,12 @@ TriggerEvent("AGDEvents:SpawnVehicle", targetPlayerID, vehicleModel --[[ STRING 
 ***
 
 # 3D Text
-### Client
+### Client (LUA)
 ```lua
 TriggerEvent("AGDEvents:3DText", x, y, z, scale --[[ INT ]], text --[[ STRING]])
 ```
 
-### Server
+### Server (LUA)
 ```lua
 TriggerEvent("AGDEvents:3DText", targetPlayerID, x, y, z, scale --[[ INT ]], text --[[ STRING ]])
 ```
